@@ -1,0 +1,20 @@
+{
+  "schemaVersion": 1,
+  "id": "telchar-works.paper",
+  "name": "Paper",
+  "version": "1.0.0",
+  "author": "Telchar Works",
+  "description": "Screen-wide paper matte and Desk Lamp with automatic fullscreen pause.",
+  "kinds": ["service", "bar-widget"],
+  "entryPoints": {
+    "service": "Service.qml",
+    "barWidget": "BarWidget.qml"
+  },
+  "barWidget": {
+    "displayName": "Paper",
+    "description": "Control the paper matte, Desk Lamp, and snooze.",
+    "category": "Appearance",
+    "allowMultiple": false,
+    "defaultSection": "centerBegin"
+  }
+}
