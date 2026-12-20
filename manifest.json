@@ -4,6 +4,7 @@
   "name": "Paper",
   "version": "1.0.0",
   "author": "Telchar Works",
+  "license": "MIT",
   "description": "Screen-wide paper matte and Desk Lamp with automatic fullscreen pause.",
   "kinds": ["service", "bar-widget"],
   "entryPoints": {
