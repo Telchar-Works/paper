@@ -59,6 +59,8 @@ After editing `paper.frag`, rebuild the checked-in shader with the latest stable
 /usr/lib/qt6/bin/qsb --glsl '100 es,120,150' -o paper.frag.qsb paper.frag
 ```
 
+[GitLab CI](https://gitlab.com/telchar-works/paper/-/pipelines) runs `verify-shader` against a pinned Arch Linux image and package archive snapshot. It rebuilds the bundle into a temporary file and fails if any byte differs from the committed bundle.
+
 ## Sources
 
 - Lin, Y.-T., Lin, P.-H., Hwang, S.-L., Jeng, S.-C., & Liao, C.-C. (2009). Investigation of legibility and visual fatigue for simulated flexible electronic paper under various surface treatments and ambient illumination conditions. *Applied Ergonomics, 40*(5), 922–928. [doi:10.1016/j.apergo.2009.01.003](https://doi.org/10.1016/j.apergo.2009.01.003)

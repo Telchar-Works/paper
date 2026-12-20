@@ -1,0 +1,15 @@
+verify-shader:
+  stage: test
+  image: docker.io/library/archlinux@sha256:02487d5634a88ef78f93874fa4008dfd60c20cd785cb7dccb0757b130cf49662
+  timeout: 10m
+  before_script:
+    - printf '%s\n' 'Server = https://archive.archlinux.org/repos/2026/12/19/$repo/os/$arch' > /etc/pacman.d/mirrorlist
+    - pacman -Syy --noconfirm qt6-shadertools
+  script:
+    - test "$(pacman -Q qt6-shadertools)" = 'qt6-shadertools 6.12.1-1'
+    - test "$(/usr/lib/qt6/bin/qsb --version)" = 'qsb 6.12.1'
+    - rebuild=$(mktemp -d)
+    - trap 'rm -f -- "$rebuild/paper.frag.qsb"; rmdir -- "$rebuild"' EXIT
+    - /usr/lib/qt6/bin/qsb --glsl '100 es,120,150' -o "$rebuild/paper.frag.qsb" paper.frag
+    - cmp -- paper.frag.qsb "$rebuild/paper.frag.qsb"
+    - echo 'The rebuilt shader matches paper.frag.qsb byte for byte.'
