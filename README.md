@@ -1,4 +1,7 @@
-# Paper for Omarchy
+# <img src="branding/paper.svg" alt="" width="32" height="32"> Paper for Omarchy
+
+[![Omarchy Marketplace](https://img.shields.io/badge/Omarchy-Marketplace-3465a4)](https://plugins.omarchy.org/plugin.html?id=telchar-works.paper)
+[![GitLab CI pipeline](https://gitlab.com/telchar-works/paper/badges/main/pipeline.svg)](https://gitlab.com/telchar-works/paper/-/pipelines)
 
 Paper adds a static, click-through matte to your displays. Follow Theme uses Shade highlights on light Omarchy themes and Lift shadows on dark themes. Either blend can be selected manually. This follows the desktop theme, including when an app or browser page uses a different palette of its own. Choose Fine grain, Smooth for an even matte, or Soft fiber for a coarser texture. The separate Desk Lamp adds a soft or amber glow from the top (default), left, right, or bottom. Light Bar sends a wide glow down from the top edge. Paper does not capture the screen or change display brightness settings.
 

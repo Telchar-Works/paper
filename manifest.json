@@ -5,7 +5,7 @@
   "version": "1.0.0",
   "author": "Telchar Works",
   "license": "MIT",
-  "description": "Screen-wide paper matte and Desk Lamp with automatic fullscreen pause.",
+  "description": "Screen-wide paper matte and Desk Lamp with automatic fullscreen pause. Why this exists: I’m neurodivergent, and some screens feel too loud. E-Ink readers felt calmer to me, so I built Paper to soften harsh highlights and give my desktop a more paper-like feel.",
   "kinds": ["service", "bar-widget"],
   "entryPoints": {
     "service": "Service.qml",
